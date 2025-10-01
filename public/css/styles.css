@@ -115,7 +115,7 @@ button:disabled {
 /* Message Styles */
 
 .message {
-    margin-bottom: 16px;   
+    margin-bottom: 4px;   
 }
 
 .message__name {
@@ -138,7 +138,7 @@ button:disabled {
 .compose {
     display: flex;
     flex-shrink: 0;
-    margin-top: 16px;
+    margin-top: 2px;
     padding: 24px;
 }
 
